@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menadżer Subskrypcji</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/2b19c90a01.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../dist/css/style.min.css">
+</head>
+
+<body>
+    <section class="overview-section">
+        <h3 class="overview-section__heading"><i class="fa-solid fa-credit-card"></i> Podsumowanie</h3>
+        <p class="overview-section__price">0zł</p>
+        <p class="overview-section__description">To miesięczny koszt twoich subskrybcji.</p>
+    </section>
+    <section class="subscriptions-section">
+        <h3 class="subscriptions-section__heading"><i class="fa-brands fa-spotify"></i> Moje Subskrypcje</h3>
+        <template class="subscription-temp">
+            <div class="subscriptions-section__subscription">
+                <button class="subscriptions-section__subscription-delete-btn">
+                    <i class="fa-solid fa-trash-can subscriptions-section__subscription-delete-btn-icon"></i>
+                </button>
+                <i class="subscriptions-section__subscription-icon"></i>
+                <div>
+                    <p class="subscriptions-section__name"></p>
+                    <p class="subscriptions-section__price"></p>
+                </div>
+            </div>
+        </template>
+    </section>
+    <section class="add-new-section">
+        <h3 class="add-new-section__heading"><i class="fa-regular fa-square-plus"></i> Dodaj nową subskrypcję</h3>
+        <form class="add-new-section__form">
+            <label class="add-new-section__label" for="name">Nazwa usługi</label>
+            <input class="add-new-section__input" type="text" id="name">
+
+            <label class="add-new-section__label" for="price">Koszt (miesięczny)</label>
+            <input class="add-new-section__input" type="number" id="price">
+
+            <label class="add-new-section__label" for="category">Kategoria</label>
+            <select id="category" class="add-new-section__select">
+                <option value="0" selected disabled>- Wybierz kategorie -</option>
+                <option value="1">Muzyka</option>
+                <option value="2">Filmy</option>
+                <option value="3">Sport</option>
+                <option value="4">Inne</option>
+            </select>
+            <button type="button" class="add-new-section__btn">Dodaj</button>
+        </form>
+    </section>
+    <script src="../dist/js/main.min.js"></script>
+</body>
+
+</html>
